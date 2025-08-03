@@ -1,0 +1,216 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --color-background: #FAFAFA; /* gray-50 */
+    --color-foreground: #212121; /* gray-900 */
+    --color-border: rgba(0, 0, 0, 0.12); /* transparent black */
+    --color-input: #FFFFFF; /* white */
+    --color-ring: #1976D2; /* blue-700 */
+    
+    /* Card Colors */
+    --color-card: #FFFFFF; /* white */
+    --color-card-foreground: #212121; /* gray-900 */
+    
+    /* Popover Colors */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #212121; /* gray-900 */
+    
+    /* Muted Colors */
+    --color-muted: #F5F5F5; /* gray-100 */
+    --color-muted-foreground: #757575; /* gray-600 */
+    
+    /* Primary Colors */
+    --color-primary: #1976D2; /* blue-700 */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #388E3C; /* green-600 */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* Destructive Colors */
+    --color-destructive: #F44336; /* red-500 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #FF6F00; /* orange-800 */
+    --color-accent-foreground: #FFFFFF; /* white */
+    
+    /* Success Colors */
+    --color-success: #4CAF50; /* green-500 */
+    --color-success-foreground: #FFFFFF; /* white */
+    
+    /* Warning Colors */
+    --color-warning: #FF9800; /* orange-500 */
+    --color-warning-foreground: #212121; /* gray-900 */
+    
+    /* Error Colors */
+    --color-error: #F44336; /* red-500 */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    /* Surface Color */
+    --color-surface: #FFFFFF; /* white */
+    
+    /* Text Colors */
+    --color-text-primary: #212121; /* gray-900 */
+    --color-text-secondary: #757575; /* gray-600 */
+  }
+
+  .dark {
+    /* Core Colors - Dark Mode */
+    --color-background: #121212; /* dark gray */
+    --color-foreground: #FFFFFF; /* white */
+    --color-border: rgba(255, 255, 255, 0.12); /* transparent white */
+    --color-input: #1E1E1E; /* dark gray */
+    --color-ring: #90CAF9; /* blue-300 */
+    
+    /* Card Colors - Dark Mode */
+    --color-card: #1E1E1E; /* dark gray */
+    --color-card-foreground: #FFFFFF; /* white */
+    
+    /* Popover Colors - Dark Mode */
+    --color-popover: #1E1E1E; /* dark gray */
+    --color-popover-foreground: #FFFFFF; /* white */
+    
+    /* Muted Colors - Dark Mode */
+    --color-muted: #2E2E2E; /* darker gray */
+    --color-muted-foreground: #BDBDBD; /* gray-400 */
+    
+    /* Primary Colors - Dark Mode */
+    --color-primary: #90CAF9; /* blue-300 */
+    --color-primary-foreground: #121212; /* dark gray */
+    
+    /* Secondary Colors - Dark Mode */
+    --color-secondary: #81C784; /* green-300 */
+    --color-secondary-foreground: #121212; /* dark gray */
+    
+    /* Destructive Colors - Dark Mode */
+    --color-destructive: #EF5350; /* red-400 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors - Dark Mode */
+    --color-accent: #FFB74D; /* orange-300 */
+    --color-accent-foreground: #121212; /* dark gray */
+    
+    /* Success Colors - Dark Mode */
+    --color-success: #66BB6A; /* green-400 */
+    --color-success-foreground: #121212; /* dark gray */
+    
+    /* Warning Colors - Dark Mode */
+    --color-warning: #FFB74D; /* orange-300 */
+    --color-warning-foreground: #121212; /* dark gray */
+    
+    /* Error Colors - Dark Mode */
+    --color-error: #EF5350; /* red-400 */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    /* Surface Color - Dark Mode */
+    --color-surface: #1E1E1E; /* dark gray */
+    
+    /* Text Colors - Dark Mode */
+    --color-text-primary: #FFFFFF; /* white */
+    --color-text-secondary: #BDBDBD; /* gray-400 */
+  }
+
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  .font-mono {
+    font-family: 'Roboto Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Material Design Elevation Shadows */
+  .elevation-0 {
+    box-shadow: none;
+  }
+  
+  .elevation-1 {
+    box-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2), 0px 1px 1px 0px rgba(0,0,0,0.14), 0px 1px 3px 0px rgba(0,0,0,0.12);
+  }
+  
+  .elevation-3 {
+    box-shadow: 0px 3px 5px -1px rgba(0,0,0,0.2), 0px 6px 10px 0px rgba(0,0,0,0.14), 0px 1px 18px 0px rgba(0,0,0,0.12);
+  }
+  
+  .elevation-6 {
+    box-shadow: 0px 3px 5px -1px rgba(0,0,0,0.2), 0px 9px 12px 1px rgba(0,0,0,0.14), 0px 3px 16px 2px rgba(0,0,0,0.12);
+  }
+  
+  .elevation-8 {
+    box-shadow: 0px 5px 5px -3px rgba(0,0,0,0.2), 0px 8px 10px 1px rgba(0,0,0,0.14), 0px 3px 14px 2px rgba(0,0,0,0.12);
+  }
+  
+  .elevation-12 {
+    box-shadow: 0px 7px 8px -4px rgba(0,0,0,0.2), 0px 12px 17px 2px rgba(0,0,0,0.14), 0px 5px 22px 4px rgba(0,0,0,0.12);
+  }
+  
+  /* Dark mode elevation shadows */
+  .dark .elevation-1 {
+    box-shadow: 0px 2px 1px -1px rgba(0,0,0,0.4), 0px 1px 1px 0px rgba(0,0,0,0.28), 0px 1px 3px 0px rgba(0,0,0,0.24);
+  }
+  
+  .dark .elevation-3 {
+    box-shadow: 0px 3px 5px -1px rgba(0,0,0,0.4), 0px 6px 10px 0px rgba(0,0,0,0.28), 0px 1px 18px 0px rgba(0,0,0,0.24);
+  }
+  
+  .dark .elevation-6 {
+    box-shadow: 0px 3px 5px -1px rgba(0,0,0,0.4), 0px 9px 12px 1px rgba(0,0,0,0.28), 0px 3px 16px 2px rgba(0,0,0,0.24);
+  }
+  
+  .dark .elevation-8 {
+    box-shadow: 0px 5px 5px -3px rgba(0,0,0,0.4), 0px 8px 10px 1px rgba(0,0,0,0.28), 0px 3px 14px 2px rgba(0,0,0,0.24);
+  }
+  
+  .dark .elevation-12 {
+    box-shadow: 0px 7px 8px -4px rgba(0,0,0,0.4), 0px 12px 17px 2px rgba(0,0,0,0.28), 0px 5px 22px 4px rgba(0,0,0,0.24);
+  }
+  
+  /* Spring Animation Utilities */
+  .spring-transition {
+    transition: all 200ms cubic-bezier(0.4, 0.0, 0.2, 1);
+  }
+  
+  .spring-transition-slow {
+    transition: all 300ms cubic-bezier(0.4, 0.0, 0.2, 1);
+  }
+  
+  /* Micro-interaction Scale */
+  .scale-press {
+    transform: scale(0.95);
+  }
+  
+  /* Pulse Animation for Connection States */
+  .pulse-connection {
+    animation: pulse-connection 2s cubic-bezier(0.4, 0.0, 0.6, 1) infinite;
+  }
+  
+  @keyframes pulse-connection {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.7;
+    }
+  }
+}
